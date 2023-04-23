@@ -4,7 +4,7 @@
   * Receiving a contact number when sending a report.
   * The system will store the reports in the DB in the cloud.
         
-# Functional Requirements:
+# Non - Functional Requirements:
 
    * The system requires an internet connection.
    * The system will allow access to up to 30 users at the same time.

@@ -57,3 +57,36 @@
 **Post conditions:**<br>
     The user will make the report, the report will enter to the DataBase.
 
+<br><br>
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+# Delete report on website.
+**Name:**<br>
+	 delete report on website.
+
+**Description:**<br>
+	The administrator will be able to delete reports from the D.B. by using the website.
+
+**Actors:**<br>
+	Admin, Database.
+
+**Preconditions:**<br>
+	  1) Logged in as admin.
+
+**Basic flow:**
+	<br>1) Click on login
+	<br>2) Table of reports will show up
+	<br>3) Choose a report from the table
+	<br>4) Click on 'Edit' 
+  	<br>5) Delete the content
+  	<br>6) Click on 'Modify'
+
+**Alternate flow:**<br>
+	--------
+
+**Exception flow:**<br>
+	  1) The admin edited the content but didn't click on 'Modify' ---> An exeption message wil pop up alerting that the chaneges wern't saved.
+
+**Post conditions:**<br>
+    The page's content was modified and saved.
+
+

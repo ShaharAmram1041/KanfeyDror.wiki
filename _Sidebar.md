@@ -3,4 +3,4 @@
 * [Use-Cases](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Use-Cases)<br>
 * [Use-Cases Details](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Use-Cases-Details)<br>
 * [Requirements](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Requirements)
-* [Risk Table] (https://github.com/ShaharAmram1041/KanfeiDror/wiki/Risk-Tables)
+* [Risk Table](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Risk-Tables)

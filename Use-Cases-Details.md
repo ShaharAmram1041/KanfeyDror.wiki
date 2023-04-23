@@ -27,7 +27,7 @@
 **Post conditions:**
 	<br> The information's content was modified and saved.
 
-<br><br>
+
 -----------------------------------------------------------------------------------------------------------------------------------------------------
 # Make a report
 **Name:**<br>
@@ -57,7 +57,7 @@
 **Post conditions:**<br>
     The user will make the report, the report will enter to the DataBase.
 
-<br><br>
+
 -----------------------------------------------------------------------------------------------------------------------------------------------------
 # Delete report on website.
 **Name:**<br>
@@ -89,7 +89,7 @@
 **Post conditions:**<br>
     The page's content was modified and saved.
 
-<br><br>
+
 -----------------------------------------------------------------------------------------------------------------------------------------------------
 # View info on website.
 **Name:**<br>
@@ -115,5 +115,37 @@
 
 **Post conditions:**<br>
     The user will see the information.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+# Login
+**Name:**<br>
+	 Login.
+
+**Description:**<br>
+	The association members and the administrator will have the ability to enter the website by user name and password.
+
+**Actors:**<br>
+	Administrator and the members of the assocation.
+
+**Preconditions:**<br>
+	  Must be a member of the association.
+
+**Basic flow:**
+	<br>1) Open the website.
+	<br>2) Insert username and password.
+	<br>3) Optional: check box of keep me signed in.
+	<br>4) Press login.
+
+**Alternate flow:**<br>
+	--------
+
+**Exception flow:**<br>
+	  1) If the user insert a wrong password/username, the website will inform the user and won't let him enter.
+
+
+**Post conditions:**<br>
+    The user will get access to the data base.
+
+<br><br>
 
 

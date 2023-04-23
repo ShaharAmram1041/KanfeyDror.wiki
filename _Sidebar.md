@@ -1,1 +1,1 @@
-* Home
+* [Home](https://github.com/ShaharAmram1041/KanfeiDror/wiki)

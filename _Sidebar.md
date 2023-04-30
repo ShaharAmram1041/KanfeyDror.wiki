@@ -3,4 +3,6 @@
 * [Use-Cases](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Use-Cases)<br>
 * [Use-Cases Details](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Use-Cases-Details)<br>
 * [Requirements](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Requirements)
-* [Risk Table](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Risk-Table)
+* [Risks Table](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Risks-Table)
+* [Design - Aerchitecture](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Design---Architecture/_edit)
+* [Design - Data Base](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Design---Architecture/_edit)

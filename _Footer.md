@@ -1,4 +1,4 @@
-# KANFEI DROR PROTOTYPE 
-pdf file 👆 
+# KANFEI DROR 
+
 
 ## About the association

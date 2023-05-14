@@ -1,2 +1,2 @@
- 
-![logo-footer](https://github.com/ShaharAmram1041/KanfeiDror/assets/126160304/af697859-8c7b-481f-a77c-73707b77b7d8)
+ <img align="right" width="250" height="90" src="https://kanfeydror.org/wp-content/uploads/2022/09/logo-4.png">
+

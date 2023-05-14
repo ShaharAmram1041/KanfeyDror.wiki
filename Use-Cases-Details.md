@@ -76,21 +76,25 @@
 	  1) Logged in as admin.
 
 **Basic flow:**
-	<br>1) Click on login
-	<br>2) Table of reports will show up
-	<br>3) Choose a report from the table
-	<br>4) Click on 'Edit' 
-  	<br>5) Delete the content
-  	<br>6) Click on 'Modify'
+	<br>1) Click on login.
+        <br>2) Enter username and password of the legal admin.
+        <br>3) Click on the 'manage reports' button.
+	<br>4) Table of reports will show up in the site.
+        <br>5) The admin will click the 'delete' button that appears on the right side of the table.
+        <br>6) The system will issue a message as to whether it intends to delete the information.
+        <br>7) The admin will approve, the line containing the report will be deleted.
+
 
 **Alternate flow:**<br>
 	--------
 
 **Exception flow:**<br>
-	  1) The admin edited the content but didn't click on 'Modify' ---> An exeption message wil pop up alerting that the chaneges wern't saved.
+         <br> 1) In case of wrong details in the log in  ---> message will pop up alerting of wrong user name. 
+          <br>2) In case that the admin will not click on the approve of the deletion ---> the information will not be deleted and the line remain as usual in data base. 
+
 
 **Post conditions:**<br>
-    The page's content was modified and saved.
+    The wanted line / wanted data will be delete from the database.
 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------

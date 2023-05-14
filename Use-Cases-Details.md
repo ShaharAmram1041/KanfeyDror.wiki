@@ -1,28 +1,29 @@
-# Editing information in the website
+# Edit the home page
 **Name:**
-	<br> Editing information on website.
+	<br> Edit the home page.
 
 **Brief Description:**
-	<br> The administrator will be able to edit information about the system by using the website.
+	<br> The administrator will be able to edit information in the home page.
 
 **Actors:**
-	<br> Admin, Database.
+	<br> Admin.
 
 **Preconditions:**
 	<br> Logged in as admin.
 
 **Basic flow:**
 	<br> 1) Click on login.
-	<br> 2) Table of reports will show up.
-	<br> 3) Click on the "table edit button" .
-	<br> 4) Delete some content.
+	<br> 2) Enter valid admin user.
+	<br> 3) Press on button "send" .
+	<br> 4) Change the information.
  	<br> 5) Click on 'Modify'.
 
 **Alternate flow:**
 	<br> ----------
 
 **Exception flow:**
-	<br> The admin edited the content but didn't click on 'Modify' ---> An exeption message wil pop up alarting that the chaneges wern't saved.
+       <br> In case of wrong details in the log in  ---> message will pop up alerting of wrong user name.
+	<br> The admin edited the content but didn't click on 'Modify' ---> An exeption message wil pop up alerting that the chaneges wern't saved.
 
 **Post conditions:**
 	<br> The information's content was modified and saved.
@@ -44,8 +45,10 @@
 
 **Basic flow:**
 	<br>1) The user click on the 'Make a report' button.
-    <br>2) The user will fill the fields.
-    <br>3) The user will click on the 'Send' button.
+    <br>2) The site will open to the user a form to fill.
+    <br>3) The user will fill the fields.
+    <br>4) The user will click on the 'Send' button.
+    <br>5) The site will dispaly a message with a tracking number for this report in order to remain anonymous.
 
 **Alternate flow:**<br>
 	--------

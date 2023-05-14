@@ -91,32 +91,6 @@
 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------
-# View info on website.
-**Name:**<br>
-	 View info on website.
-
-**Description:**<br>
-	The user can view details and information about the report system of 'Kanfei Dror' organization.
-
-**Actors:**<br>
-	User,admin.
-
-**Preconditions:**<br>
-	  -------
-
-**Basic flow:**<br>
-	1) By default, the information will apear on the main screen.
-
-**Alternate flow:**<br>
-	--------
-
-**Exception flow:**<br>
-	  --------
-
-**Post conditions:**<br>
-    The user will see the information.
-
------------------------------------------------------------------------------------------------------------------------------------------------------
 # Login
 **Name:**<br>
 	 Login.

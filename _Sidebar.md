@@ -7,3 +7,4 @@
 * [Design - Architecture](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Design---Architecture)
 * [Design - Data Base](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Design-Data-Base)
 * [Prototype](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Prototype)
+* [Test Plan](https://github.com/ShaharAmram1041/KanfeiDror/wiki/Test-plan)
